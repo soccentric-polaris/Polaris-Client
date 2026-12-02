@@ -15,7 +15,7 @@ JOBS := $(shell nproc)
 # QEMU ARM64 emulation can't sustain as many parallel GCC processes as the
 # host; cap Docker cross-builds to avoid cc1plus segfaults under heavy load.
 DOCKER_JOBS := $(shell echo $$(( $(shell nproc) < 4 ? $(shell nproc) : 4 )))
-DOCKER_IMAGE := polaris
+DOCKER_IMAGE := polaris-client
 
 # Mount the *parent* Polaris/ directory so both Polaris-Client and Polaris-HAL
 # are visible inside the container (CMakeLists.txt references ../Polaris-HAL/...).

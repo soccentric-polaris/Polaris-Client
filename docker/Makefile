@@ -1,4 +1,4 @@
-IMAGE_NAME ?= polaris
+IMAGE_NAME ?= polaris-client
 
 .PHONY: build run clean delete-images
 
