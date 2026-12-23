@@ -60,3 +60,12 @@ make test           # ctest inside Docker
 ```
 
 The repository also contains Docker build/test targets for cross-compilation. Hardware access, server interoperability, systemd installation, and recovery from a full spool are not verified by the repository tests.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
