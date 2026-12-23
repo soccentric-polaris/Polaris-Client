@@ -1,6 +1,6 @@
 [Unit]
 Description=Polaris Client — gRPC daemon for IV&V hardware validation
-Documentation=https://github.com/SiliconCentric/Polaris-Client
+Documentation=https://github.com/soccentric-polaris/Polaris-Client
 After=network-online.target
 Wants=network-online.target
 StartLimitIntervalSec=60
